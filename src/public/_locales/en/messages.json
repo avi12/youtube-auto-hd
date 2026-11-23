@@ -2,6 +2,7 @@
 "cj_i18n_00354":{"message":"Donate"},
 "cj_i18n_01057":{"message":"YouTube Music"},
 "cj_i18n_01605":{"message":"Help with translations"},
+"cj_i18n_01616":{"message":"Close"},
 "cj_i18n_02146":{"message":"Automatically set the video quality on YouTube according to its FPS!"},
 "cj_i18n_02148":{"message":"FPS videos"},
 "cj_i18n_02149":{"message":"FPS and below"},
@@ -24,5 +25,7 @@
 "cj_i18n_08028":{"message":"Quality"},
 "cj_i18n_08029":{"message":"Apply on YouTube Music"},
 "cj_i18n_08030":{"message":"Use global quality preferences"},
+"cj_i18n_08203":{"message":"Use HDR when available"},
+"cj_i18n_08204":{"message":"HDR"},
 "cj_i18n_todo":{"message":""}
 }
